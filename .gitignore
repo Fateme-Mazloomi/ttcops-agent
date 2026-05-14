@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Keep large/raw datasets local
+data/*.csv
+data/*.xlsx
+!data/.gitkeep
